@@ -1,4 +1,5 @@
-# Projekt: Virales Roblox Spiel
+# Projekt: Jump in a Pond for Brainrots (Roblox)
+- **Map-Layout:** Zentraler Tiefsee-Teich in der Mitte (Spieler springen hinein, tauchen ab und sammeln Brainrots), drumherum 6 Spieler-Basen im Kreis.
 - **Budget:** 0 € Zusatzbudget.
 - **Moodboard:** Screenshots im Repo dienen nur als grobe Stil-Referenz (bunte Cartoon-Optik, runde Buttons, klare Zahlen) – nichts 1:1 kopieren.
 - **UI-Regeln:** Mobile-First & PC. Immer `Scale` statt fester Pixel-Offsets nutzen, plus `UICorner`, `UIStroke` und `UIAspectRatioConstraint`.
