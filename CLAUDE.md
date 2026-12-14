@@ -1,0 +1,15 @@
+# Projekt: Virales Roblox Spiel
+- **Budget:** 0 € Zusatzbudget.
+- **Moodboard:** Screenshots im Repo dienen nur als grobe Stil-Referenz (bunte Cartoon-Optik, runde Buttons, klare Zahlen) – nichts 1:1 kopieren.
+- **UI-Regeln:** Mobile-First & PC. Immer `Scale` statt fester Pixel-Offsets nutzen, plus `UICorner`, `UIStroke` und `UIAspectRatioConstraint`.
+- **Code-Architektur:** Geld-, Spawner- und Klau-Logik strikt auf dem Server (`ServerScriptService`). UI-/Client-Code getrennt in `StarterPlayerScripts`.
+- **Token-Sparmodus:** Knappe Antworten ohne Floskeln, nur kleinstmögliche gezielte Änderungen statt kompletter Neuausgaben, Stand nach Schritten in `todo.md` pflegen.
+- ## Gameplay-Vorbild (Mechanik-Prinzip, keine 1:1-Kopien)
+- **"Steal an Egg / Base-Raid"-Loop:** Objekte/Kreaturen/Eier spawnen oder generieren Einkommen, Spieler sichern sie auf eigenen Slots/Basen und können ungeschützte Beute anderer Spieler klauen, während temporäre Basis-Sperren/Schutzphasen Risiko und Spannung erzeugen.
+- **"Throw a Bait / RNG-Catch"-Loop:** Spieler werfen Köder/Items in eine Zone oder ein Gewässer, lösen eine kurze Spannungs-/Warte- oder Zufallsphase (Seltenheitsstufen, Effekte, Mutationen) aus und sammeln seltene Treffer ein, um Upgrades zu finanzieren.
+- **Warum das viral geht:** Schneller Risiko-Belohnungs-Kick, sichtbare Seltenheits-Auras/Effekte, soziale Interaktion (Klauen, Trolling, Flexen) und kurze Runden/Spikes für Clips.
+- **Regel:** Nur die Spielmechanik und Spannungskurve als Inspiration nutzen – eigene Namen, Modelle, Sounds und UI bauen.
+- ## Workspace- & Asset-Nutzung (Roblox Studio)
+- **Modelle finden:** Vor dem Bauen/Verdrahten im `workspace` (und ggf. `ReplicatedStorage`) nach bereits eingefügten Modellen, Parts und Ordnern suchen, statt neue Platzhalter zu erfinden, wenn passende Assets schon da sind.
+- **Sauberkeit & Sicherheit:** Vorhandene Modelle im `workspace` prüfen, unnötige oder verdächtige Fremd-Scripts darin entfernen/melden und Modelle für Spawns/Slots sauber gruppieren (`Model` / `PrimaryPart`).
+- **Direkte Anbindung:** Über Roblox Studio MCP zuerst die aktuelle Struktur im `workspace` inspizieren, bevor Scripts oder UI-Verknüpfungen angelegt werden.
